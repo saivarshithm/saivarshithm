@@ -18,6 +18,3 @@
 <sub>**DESIGN · BUILD · VERIFY**</sub>
 
 </div>
-
----
-
