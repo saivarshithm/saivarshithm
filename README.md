@@ -21,6 +21,6 @@
 
 ---
 
-<p align="center">
-  <a href="https://www.buymeacoffee.com/saivarshithm"><img src="https://raw.githubusercontent.com/saivarshithm/saivarshithm/8f33a518f0b2caa0934ffccdc1d9faa2c931bc00/assets/coffee-card.png" width="420" alt="Buy saivarshithm a coffee"></a>
-</p>
+## Support my work ☕
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/saivarshithm)
